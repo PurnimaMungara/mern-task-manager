@@ -1,6 +1,6 @@
 
 const BASE =
-  import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+  "https://mern-task-manager-7.onrender.com";
 
 async function request(path, options = {}) {
   try {
