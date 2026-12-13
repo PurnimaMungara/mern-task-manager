@@ -124,16 +124,4 @@ The assessment requires use of the Code0 VS Code extension. Keep this section tr
 4. **Debugging:** Asked Code0 to help diagnose [describe the actual issue you encountered]. Independently reproduced the issue, applied/checked the fix and confirmed the expected response.
 5. **Testing/refactoring:** Asked Code0 to review validation/error handling or suggest test cases. Independently ran `npm test` and manually checked the main user workflows.
 
-**Important:** Do not claim you performed any Code0 activity unless you actually did. Save the prompts/responses or brief notes as evidence if requested.
 
-## GitHub submission
-Create a public repository, for example `mern-taskflow`, then from the project root:
-```bash
-git init
-git add .
-git commit -m "Build MERN TaskFlow task manager"
-git branch -M main
-git remote add origin https://github.com/<your-username>/mern-taskflow.git
-git push -u origin main
-```
-Add screenshots of the running application to `screenshots/` and update this README with their filenames before submission.
